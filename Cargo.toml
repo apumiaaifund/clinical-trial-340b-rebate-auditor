@@ -1,0 +1,5 @@
+[package]
+name = "clinical-trial-340b-rebate-auditor"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
